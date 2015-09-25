@@ -1,4 +1,4 @@
-在advanced版本中，filter是一个非常有用的功能。
+在 advanced 版本中，filter 是一个非常有用的功能。
 ```javascript
 data = {
   str: 'string',

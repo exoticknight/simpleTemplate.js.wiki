@@ -23,10 +23,10 @@ data = {
 |length|{=data.arr \| length}<br>{=data.str \| length}|3<br>6|
 |first|{=data.arr \| first}<br>{=data.str \| first}|1<br>s|
 |last|{=data.arr \| last}<br>{=data.str \| last}|3<br>g|
-|slice|{=data.arr \| slice 1}<br>{=data.str \| slice 2 -1}|[2,3]<br>rin|
+|slice|{=data.arr \| slice 1}<br>{=data.str \| slice 2 -1}|2,3<br>rin|
 |prepend|{=data.str \| prepend "new "}|new string|
 |append|{=data.str \| append "s"}|strings|
-|push|{=data.arr \| push 4}|[1,2,3,4]|
+|push|{=data.arr \| push 4}|1,2,3,4|
 |join|{=data.arr \| join "/"}|1/2/3|
 |plus|{=data.num \| plus 1}|5|
 |minus|{=data.num \| minus 1}|3|
